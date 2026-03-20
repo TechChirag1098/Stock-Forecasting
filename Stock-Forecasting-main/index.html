@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Stock Forecasting</title>
+
+    <!-- Runtime API base override so we can change backend without rebuilding -->
+    <script>
+      // Set runtime API base (can be overridden by hosting platform if needed)
+      window.__API_BASE_URL__ = 'https://stock-forecasting-production-07c1.up.railway.app';
+      console.log('window.__API_BASE_URL__ ->', window.__API_BASE_URL__);
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
