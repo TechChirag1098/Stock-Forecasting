@@ -12,6 +12,7 @@ import {
   Activity,
   Sparkles,
 } from "lucide-react";
+import { toast } from "sonner";
 
 interface LandingPageProps {
   onNavigate: (page: "dashboard" | "landing") => void;
@@ -56,6 +57,7 @@ export function LandingPage({ onNavigate }: LandingPageProps) {
               <Button
                 variant="outline"
                 size="lg"
+                onClick={() => toast.info("API connection features are currently in development.")}
                 className="glass-panel-subtle hover:glass-panel transition-all duration-300 border-glass-border text-lg px-8 py-6"
               >
                 <BarChart3 className="w-5 h-5 mr-2" />
@@ -263,6 +265,7 @@ export function LandingPage({ onNavigate }: LandingPageProps) {
               <Button
                 variant="outline"
                 size="lg"
+                onClick={() => toast.info("Documentation will be available in the upcoming release.")}
                 className="glass-panel-subtle hover:glass-panel transition-all duration-300 border-glass-border text-lg px-10 py-6"
               >
                 <Download className="w-5 h-5 mr-2" />

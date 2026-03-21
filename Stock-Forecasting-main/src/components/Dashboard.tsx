@@ -16,7 +16,7 @@ import { toast } from "sonner";
 
 const backendUrl =
   import.meta.env.VITE_API_BASE_URL ??
-  "https://stock-forecasting-production-07c1.up.railway.app";
+  "http://127.0.0.1:5000";
 
 console.log("=== DASHBOARD LOADED ===");
 console.log("Backend API URL:", backendUrl);
